@@ -30,8 +30,14 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# local env files — ignore real secrets, keep .example files trackable
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+!.env.example
+!server/.env.example
 
 # typescript
 *.tsbuildinfo
